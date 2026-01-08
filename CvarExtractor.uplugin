@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "CVar Extractor",
+	"Description": "Plugin to extract console variables and their history to JSON format",
+	"Category": "Tools",
+	"CreatedBy": "Ari Arnbjörnsson",
+	"CreatedByURL": "https://ari.games",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": false,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "CVarExtractor",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
