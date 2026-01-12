@@ -7,6 +7,6 @@ Copy this plugin to either your PRROJECT_DIR/Plugins or ENGINE_DIR/Plugins folde
 # Usage
 Run:
 
-    UnrealEditor-Cmd.exe ProjectPath -run=CvarExtractor
+    .\Engine\Binaries\Win64\UnrealEditor-Cmd.exe "ProjectPath" -run=CvarExtractor -AllowCommandletRendering -AllowCommandletAudio
 
 Results will be saved into `Saved/CvarExtract.json`, unless overridden with `-OutputPath=YourNewPath`.
